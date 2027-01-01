@@ -279,9 +279,23 @@ img { display: block; max-width: 100%; }
   text-align: center;
 }
 
-.nav-links a:hover, .nav-links a:active {
+@media (hover: hover) and (pointer: fine) {
+  .nav-links a:hover {
+    background: var(--blue-tint);
+    color: var(--blue);
+  }
+}
+.nav-links a:active,
+.nav-links a.is-active {
   background: var(--blue-tint);
   color: var(--blue);
+}
+.nav-links a:focus {
+  outline: none;
+}
+.nav-links a:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
 }
 
 /* Hero banner section */
@@ -2509,6 +2523,30 @@ footer {
   document.querySelectorAll('.case-card[data-case]').forEach(card => {
     card.addEventListener('click', () => openCase(card.dataset.case));
   });
+
+  // Single active nav link tracking (click + scroll)
+  const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+  function setActiveNav(hash) {
+    navLinks.forEach(a => {
+      a.classList.toggle('is-active', a.getAttribute('href') === hash);
+    });
+  }
+  navLinks.forEach(a => {
+    a.addEventListener('click', () => {
+      setActiveNav(a.getAttribute('href'));
+      a.blur();
+    });
+  });
+  const trackedSecs = navLinks
+    .map(a => document.querySelector(a.getAttribute('href')))
+    .filter(Boolean);
+  if ('IntersectionObserver' in window && trackedSecs.length) {
+    const navObs = new IntersectionObserver(entries => {
+      const visible = entries.filter(e => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (visible) setActiveNav('#' + visible.target.id);
+    }, { rootMargin: '-20% 0px -65% 0px', threshold: [0.05, 0.25, 0.5] });
+    trackedSecs.forEach(sec => navObs.observe(sec));
+  }
   caseModalClose.addEventListener('click', closeCase);
   caseModal.addEventListener('click', e => {
     if (e.target === caseModal) closeCase();
