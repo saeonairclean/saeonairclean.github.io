@@ -136,17 +136,24 @@ img { display: block; max-width: 100%; }
   min-width: 0;
 }
 .nav-links::-webkit-scrollbar { display: none; }
-.nav-links a {
+.nav-links a,
+.nav-links a:link,
+.nav-links a:visited {
   font-size: 13.5px;
   font-weight: 600;
-  color: var(--ink-sub);
+  color: var(--ink-sub) !important;
+  background: transparent;
   padding: 8px 9px;
   border-radius: 10px;
   white-space: nowrap;
   min-height: 36px;
   display: inline-flex;
   align-items: center;
+  text-decoration: none;
   transition: background .15s, color .15s;
+}
+.sec {
+  scroll-margin-top: 112px;
 }
 .logo-song-btn {
   flex-shrink: 0;
@@ -282,13 +289,14 @@ img { display: block; max-width: 100%; }
 @media (hover: hover) and (pointer: fine) {
   .nav-links a:hover {
     background: var(--blue-tint);
-    color: var(--blue);
+    color: var(--blue) !important;
   }
 }
 .nav-links a:active,
-.nav-links a.is-active {
+.nav-links a.is-active,
+.nav-links a.is-active:visited {
   background: var(--blue-tint);
-  color: var(--blue);
+  color: var(--blue) !important;
 }
 .nav-links a:focus {
   outline: none;
