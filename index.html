@@ -138,11 +138,13 @@ img { display: block; max-width: 100%; }
 .nav-links::-webkit-scrollbar { display: none; }
 .nav-links a,
 .nav-links a:link,
-.nav-links a:visited {
+.nav-links a:visited,
+.nav-links .nav-btn {
   font-size: 13.5px;
   font-weight: 600;
-  color: var(--ink-sub) !important;
+  color: var(--ink-sub);
   background: transparent;
+  border: 0;
   padding: 8px 9px;
   border-radius: 10px;
   white-space: nowrap;
@@ -150,6 +152,8 @@ img { display: block; max-width: 100%; }
   display: inline-flex;
   align-items: center;
   text-decoration: none;
+  font-family: inherit;
+  cursor: pointer;
   transition: background .15s, color .15s;
 }
 .sec {
@@ -287,21 +291,25 @@ img { display: block; max-width: 100%; }
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .nav-links a:hover {
+  .nav-links a:hover,
+  .nav-links .nav-btn:hover {
     background: var(--blue-tint);
-    color: var(--blue) !important;
+    color: var(--blue);
   }
 }
 .nav-links a:active,
 .nav-links a.is-active,
-.nav-links a.is-active:visited {
+.nav-links .nav-btn:active,
+.nav-links .nav-btn.is-active {
   background: var(--blue-tint);
-  color: var(--blue) !important;
+  color: var(--blue);
 }
-.nav-links a:focus {
+.nav-links a:focus,
+.nav-links .nav-btn:focus {
   outline: none;
 }
-.nav-links a:focus-visible {
+.nav-links a:focus-visible,
+.nav-links .nav-btn:focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 2px;
 }
@@ -1421,12 +1429,12 @@ footer {
       <span>새온 에어클린</span>
     </a>
     <nav class="nav-links" aria-label="메뉴">
-      <a href="#pricing">요금표</a>
-      <a href="#cases">작업 사례</a>
-      <a href="#before-after">전/후 비교</a>
-      <a href="#videos">현장 영상</a>
-      <a href="#gallery">실제 시공</a>
-      <a href="#faq">FAQ</a>
+      <button type="button" class="nav-btn" data-target="#pricing">요금표</button>
+      <button type="button" class="nav-btn" data-target="#cases">작업 사례</button>
+      <button type="button" class="nav-btn" data-target="#before-after">전/후 비교</button>
+      <button type="button" class="nav-btn" data-target="#videos">현장 영상</button>
+      <button type="button" class="nav-btn" data-target="#gallery">실제 시공</button>
+      <button type="button" class="nav-btn" data-target="#faq">FAQ</button>
     </nav>
     <button type="button" id="logoSongBtn" class="logo-song-btn" aria-pressed="false" aria-label="새온 에어클린 로고송 듣기">
       <span id="logoSongIcon" aria-hidden="true">🎵</span>
@@ -2532,21 +2540,24 @@ footer {
     card.addEventListener('click', () => openCase(card.dataset.case));
   });
 
-  // Single active nav link tracking (click + scroll)
-  const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+  // Single active nav link tracking (click + scroll) using buttons to prevent browser :visited color override
+  const navLinks = Array.from(document.querySelectorAll('.nav-links .nav-btn[data-target]'));
   function setActiveNav(hash) {
-    navLinks.forEach(a => {
-      a.classList.toggle('is-active', a.getAttribute('href') === hash);
+    navLinks.forEach(btn => {
+      btn.classList.toggle('is-active', btn.dataset.target === hash);
     });
   }
-  navLinks.forEach(a => {
-    a.addEventListener('click', () => {
-      setActiveNav(a.getAttribute('href'));
-      a.blur();
+  navLinks.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.target;
+      const el = document.querySelector(target);
+      setActiveNav(target);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      btn.blur();
     });
   });
   const trackedSecs = navLinks
-    .map(a => document.querySelector(a.getAttribute('href')))
+    .map(btn => document.querySelector(btn.dataset.target))
     .filter(Boolean);
   if ('IntersectionObserver' in window && trackedSecs.length) {
     const navObs = new IntersectionObserver(entries => {
