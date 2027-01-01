@@ -1,0 +1,2251 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>새온에어클린</title>
+<meta name="description" content="부산·양산·김해 가정용·상가·시스템 에어컨 완전 분해세척 전문, 새온 에어클린. 실제 작업 전·후 사진과 투명한 요금 안내, 전화 상담 010-2049-7050.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="새온에어클린">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="새온에어클린 | 부산·양산·김해 에어컨 완전 분해세척">
+<meta property="og:description" content="부산·양산·김해 가정용·상가·시스템 에어컨 완전 분해세척 전문. 실제 작업 전·후 사진과 투명한 요금 안내, 전화 상담 010-2049-7050.">
+<meta property="og:url" content="https://saeonairclean.github.io/">
+<meta property="og:image" content="https://saeonairclean.github.io/assets/hero-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="새온에어클린 | 부산·양산·김해 에어컨 완전 분해세척">
+<meta name="twitter:description" content="부산·양산·김해 가정용·상가·시스템 에어컨 완전 분해세척 전문. 전화 상담 010-2049-7050.">
+<meta name="twitter:image" content="https://saeonairclean.github.io/assets/hero-banner.jpg">
+<style>
+:root {
+  --bg: #F5F8FB;
+  --surface: #FFFFFF;
+  --surface-soft: #ECF2F7;
+  --ink: #0C2338;
+  --ink-sub: #425B70;
+  --ink-muted: #6A8094;
+  --navy: #0C2942;
+  --navy-deep: #071B2C;
+  --teal: #158D8A;
+  --teal-tint: #E0F4F3;
+  --blue: #0D6EB5;
+  --blue-tint: #E1F0FB;
+  --gold: #C29C4D;
+  --line: #D8E3EC;
+  --hero-grad: linear-gradient(145deg, #071B2C 0%, #0C2942 52%, #135E7A 100%);
+  --shadow: 0 10px 28px rgb(12 41 66 / .08);
+  --shadow-strong: 0 14px 36px rgb(12 41 66 / .14);
+  --radius: 20px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #08131E;
+    --surface: #102030;
+    --surface-soft: #162B40;
+    --ink: #EEF5FA;
+    --ink-sub: #B2C7D8;
+    --ink-muted: #7F98AC;
+    --navy: #E8F2FA;
+    --navy-deep: #050D15;
+    --teal: #3AC4BF;
+    --teal-tint: rgb(58 196 191 / .16);
+    --blue: #49A8F0;
+    --blue-tint: rgb(73 168 240 / .16);
+    --gold: #DAB86C;
+    --line: #1F364C;
+    --hero-grad: linear-gradient(145deg, #061422 0%, #0C2942 55%, #114D66 100%);
+    --shadow: 0 12px 32px rgb(0 0 0 / .36);
+    --shadow-strong: 0 16px 40px rgb(0 0 0 / .48);
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Pretendard, system-ui, -apple-system, sans-serif;
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+img { display: block; max-width: 100%; }
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Sticky brand topbar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-in {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 9px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: "Do Hyeon", Pretendard, sans-serif;
+  font-size: 19px;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  min-width: 0;
+}
+.brand-badge {
+  background: #FAF8F5;
+  border-radius: 9px;
+  padding: 4px 6px;
+  border: 1px solid rgb(12 41 66 / .10);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.brand-badge img {
+  height: 20px;
+  width: auto;
+  object-fit: contain;
+}
+.nav-links {
+  display: flex;
+  gap: 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-sub);
+  padding: 8px 9px;
+  border-radius: 10px;
+  white-space: nowrap;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  transition: background .15s, color .15s;
+}
+.logo-song-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid rgb(21 141 138 / .35);
+  background: var(--teal-tint);
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  min-height: 36px;
+  transition: background .15s, color .15s, border-color .15s, transform .12s;
+}
+.logo-song-btn:hover, .logo-song-btn:active {
+  background: var(--teal);
+  color: #FFFFFF;
+  border-color: var(--teal);
+}
+.logo-song-btn.is-playing {
+  background: var(--navy);
+  color: #FFFFFF;
+  border-color: var(--navy);
+}
+@media (prefers-color-scheme: dark) {
+  .logo-song-btn.is-playing {
+    background: var(--teal);
+    color: #071B2C;
+    border-color: var(--teal);
+  }
+}
+@media (max-width: 680px) {
+  .topbar-in {
+    flex-wrap: wrap;
+    padding: 8px 14px 6px;
+    gap: 6px 10px;
+  }
+  .logo-song-btn {
+    margin-left: auto;
+    order: 2;
+  }
+  .nav-links {
+    order: 3;
+    width: 100%;
+    padding-top: 2px;
+    border-top: 1px solid color-mix(in srgb, var(--line) 65%, transparent);
+  }
+}
+/* Cases section */
+.cases-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+@media (max-width: 640px) {
+  .cases-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.case-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 0;
+  color: inherit;
+  transition: transform .15s, box-shadow .15s;
+}
+.case-card:hover, .case-card:active {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-strong);
+}
+.case-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--surface-soft);
+}
+.case-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.case-body {
+  padding: 14px 15px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.case-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.case-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--teal-tint);
+  color: var(--teal);
+}
+.case-tag.is-navy {
+  background: var(--blue-tint);
+  color: var(--blue);
+}
+.case-body strong {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.case-body p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-sub);
+}
+.case-note {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.nav-links a:hover, .nav-links a:active {
+  background: var(--blue-tint);
+  color: var(--blue);
+}
+
+/* Hero banner section */
+.hero-sec {
+  padding: 16px 0 6px;
+}
+.hero-frame {
+  border-radius: 22px;
+  overflow: hidden;
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-strong);
+}
+.hero-banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.hero-bar {
+  padding: 18px 18px 20px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+@media (min-width: 720px) {
+  .hero-bar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    gap: 20px;
+  }
+}
+.hero-copy h1 {
+  margin: 0 0 5px;
+  font-family: "Do Hyeon", Pretendard, sans-serif;
+  font-size: clamp(22px, 4.5vw, 28px);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.hero-copy p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--ink-sub);
+}
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 13px;
+  font-size: 14.5px;
+  font-weight: 700;
+  border: none;
+  transition: transform .12s ease, opacity .15s ease;
+  white-space: nowrap;
+}
+.btn:active { transform: scale(.97); }
+.btn-navy {
+  background: #0C2942;
+  color: #FFFFFF;
+  box-shadow: 0 6px 18px rgb(12 41 66 / .24);
+}
+@media (prefers-color-scheme: dark) {
+  .btn-navy {
+    background: #2EA9A5;
+    color: #061A26;
+    box-shadow: 0 6px 18px rgb(0 0 0 / .35);
+  }
+}
+.btn-white {
+  background: #FFFFFF;
+  color: #0C2942;
+  box-shadow: 0 6px 16px rgb(0 0 0 / .16);
+}
+.btn-glass {
+  background: rgb(255 255 255 / .14);
+  color: #FFFFFF;
+  border: 1px solid rgb(255 255 255 / .34);
+}
+.btn-soft {
+  background: var(--surface-soft);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+/* Sections */
+section.sec {
+  padding-top: 34px;
+}
+.sec-head {
+  margin-bottom: 14px;
+}
+.sec-title {
+  margin: 0 0 5px;
+  font-family: "Do Hyeon", Pretendard, sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sec-title::after {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--teal), var(--gold));
+}
+.sec-sub {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-sub);
+}
+
+/* Feature grid */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 11px;
+}
+@media (min-width: 640px) {
+  .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.feature {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  box-shadow: var(--shadow);
+}
+.feature svg {
+  width: 22px;
+  height: 22px;
+  color: var(--teal);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.feature h3 {
+  margin: 0 0 4px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.feature p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-sub);
+}
+
+/* Pricing tabs & panel */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-sub);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.tab.active {
+  background: #0C2942;
+  border-color: #0C2942;
+  color: #FFFFFF;
+}
+@media (prefers-color-scheme: dark) {
+  .tab.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #061A26;
+  }
+}
+.price-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.price-row:last-child { border-bottom: none; }
+.price-name {
+  margin: 0 0 3px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.price-note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+.price-amt {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--blue);
+  white-space: nowrap;
+}
+.price-foot {
+  margin: 10px 4px 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+/* Quick estimate calculator */
+.calc-card {
+  margin-top: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+.calc-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.calc-head h3 {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.calc-head span {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+.calc-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+@media (min-width: 640px) {
+  .calc-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.calc-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+}
+.calc-item-info strong {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+}
+.calc-item-info span {
+  display: block;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+.qty-ctrl {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.qty-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.qty-btn:active { transform: scale(.93); }
+.qty-val {
+  min-width: 22px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.calc-summary {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--navy-deep);
+  color: #FFFFFF;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  .calc-summary {
+    background: #17344D;
+    border: 1px solid var(--line);
+  }
+}
+.calc-sum-nums {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: baseline;
+}
+.calc-sum-nums .lbl {
+  display: block;
+  font-size: 11.5px;
+  color: rgb(255 255 255 / .72);
+  margin-bottom: 2px;
+}
+.calc-sum-nums strong {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.calc-sum-nums .time-val {
+  font-size: 16px;
+  font-weight: 700;
+  color: #7BE0DC;
+}
+.calc-reset {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgb(255 255 255 / .28);
+  background: rgb(255 255 255 / .12);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.calc-note {
+  margin: 9px 2px 0;
+  font-size: 12px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+/* Promise / reassurance cards */
+.promise-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 640px) {
+  .promise-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.promise-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.promise-num {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--teal);
+  background: var(--teal-tint);
+  padding: 4px 9px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.promise-card h3 {
+  margin: 0 0 5px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.promise-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-sub);
+}
+
+/* Detergent highlight card */
+.det-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: center;
+}
+@media (min-width: 640px) {
+  .det-card {
+    grid-template-columns: 220px 1fr;
+    padding: 22px;
+    gap: 22px;
+  }
+}
+.det-photo-box {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 170px;
+}
+.det-photo-box img {
+  width: 100%;
+  max-width: 210px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.det-info h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.det-info > p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-sub);
+}
+.det-points {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 7px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+@media (min-width: 640px) {
+  .det-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.det-points li {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 8px 11px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.det-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--teal);
+  flex-shrink: 0;
+}
+.det-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+/* Call prep strip */
+.call-prep {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  font-size: 13px;
+  color: var(--ink-sub);
+}
+.call-prep strong {
+  color: var(--ink);
+  font-size: 13.5px;
+}
+.prep-pill {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+/* Character process gallery */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+@media (min-width: 720px) {
+  .photo-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.photo-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  padding: 0;
+  text-align: left;
+  transition: transform .14s ease;
+}
+.photo-card:active { transform: scale(.98); }
+.photo-frame {
+  aspect-ratio: 3 / 4;
+  background: var(--surface-soft);
+  overflow: hidden;
+}
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.photo-cap {
+  padding: 11px 12px 12px;
+}
+.photo-cap strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+.photo-cap span {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+
+/* Steps strip */
+.steps {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+@media (min-width: 640px) {
+  .steps { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+.step {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+@media (min-width: 640px) {
+  .step {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+  }
+}
+.step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--teal-tint);
+  color: var(--teal);
+  font-size: 13.5px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.step h4 {
+  margin: 0 0 2px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.step p {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--ink-sub);
+  line-height: 1.4;
+}
+
+/* Real site photos gallery */
+.real-hint {
+  margin-top: 11px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+/* Before / After showcase */
+.ba-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+@media (min-width: 720px) {
+  .ba-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.ba-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.ba-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+  background: var(--line);
+}
+.ba-btn {
+  position: relative;
+  border: none;
+  padding: 0;
+  background: var(--surface-soft);
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  display: block;
+}
+.ba-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.ba-badge {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 3px 7px;
+  border-radius: 6px;
+  color: #FFFFFF;
+}
+.ba-badge.before { background: rgb(15 23 42 / .82); }
+.ba-badge.after { background: var(--teal); }
+.ba-body {
+  padding: 12px 14px 13px;
+}
+.ba-body strong {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+.ba-body span {
+  display: block;
+  font-size: 12.5px;
+  color: var(--ink-sub);
+  line-height: 1.4;
+}
+
+/* Video gallery */
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 640px) {
+  .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.video-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.video-card .video-frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: #07131E;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+.video-card .video-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.vid-tag {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgb(12 41 66 / .82);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+.video-cap {
+  padding: 11px 13px 12px;
+}
+.video-cap strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+.video-cap span {
+  display: block;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+/* Service area */
+.area-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+.area-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.area-pill {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--surface-soft);
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+}
+
+/* FAQ */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.faq-q {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.faq-chev {
+  width: 18px;
+  height: 18px;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  transition: transform .18s ease;
+}
+.faq-item.open .faq-chev { transform: rotate(180deg); }
+.faq-a {
+  display: none;
+  padding: 0 16px 15px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-sub);
+}
+.faq-item.open .faq-a { display: block; }
+
+/* CTA banner */
+.cta-band {
+  margin-top: 32px;
+  background: var(--hero-grad);
+  color: #FFFFFF;
+  border-radius: 24px;
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: var(--shadow-strong);
+}
+.cta-band h2 {
+  font-family: "Do Hyeon", Pretendard, sans-serif;
+  font-size: 26px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+.cta-band p {
+  font-size: 14.5px;
+  color: rgb(255 255 255 / .9);
+  margin: 0 0 18px;
+  line-height: 1.55;
+}
+.cta-band .hero-ctas { justify-content: center; }
+
+/* Footer with official logo */
+footer {
+  padding: 28px 16px 10px;
+  text-align: center;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+.footer-logo-wrap {
+  display: inline-flex;
+  background: #FAF8F5;
+  border: 1px solid rgb(12 41 66 / .1);
+  border-radius: 16px;
+  padding: 12px 18px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.footer-logo-wrap img {
+  height: 76px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Sticky mobile dock */
+.dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  background: color-mix(in srgb, var(--surface) 95%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--line);
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+}
+.dock-in {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.dock .btn { min-height: 46px; font-size: 14.5px; }
+
+/* Lightbox modal */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgb(5 12 20 / .88);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px calc(20px + env(safe-area-inset-bottom));
+  gap: 12px;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 100%;
+  max-height: 74vh;
+  border-radius: 14px;
+  object-fit: contain;
+  box-shadow: 0 20px 50px rgb(0 0 0 / .45);
+}
+.lightbox-cap {
+  color: #FFFFFF;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-align: center;
+}
+.lightbox-close {
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 999px;
+  border: 1px solid rgb(255 255 255 / .35);
+  background: rgb(255 255 255 / .14);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a href="#top" class="brand">
+      <span class="brand-badge">
+        <img src="assets/logo-mark.jpg" alt="SA 로고">
+      </span>
+      <span>새온 에어클린</span>
+    </a>
+    <nav class="nav-links" aria-label="메뉴">
+      <a href="#pricing">요금표</a>
+      <a href="#cases">작업 사례</a>
+      <a href="#before-after">전/후 비교</a>
+      <a href="#videos">현장 영상</a>
+      <a href="#gallery">실제 시공</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button type="button" id="logoSongBtn" class="logo-song-btn" aria-pressed="false" aria-label="새온 에어클린 로고송 듣기">
+      <span id="logoSongIcon" aria-hidden="true">🎵</span>
+      <span id="logoSongLabel">로고송 듣기</span>
+    </button>
+    <audio id="logoSongAudio" src="assets/logosong.mp3" preload="metadata"></audio>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero-sec">
+    <div class="hero-frame">
+      <img class="hero-banner-img" src="assets/hero-banner.jpg" alt="새온 에어클린 - 에어컨 분해세척 전문, 깨끗한 공기, 쾌적한 실내, 안심관리">
+      <div class="hero-bar">
+        <div class="hero-copy">
+          <h1>속까지 깨끗해야 진짜 시원한 바람입니다</h1>
+          <p>부산·양산·김해 가정용·상가 시스템 에어컨 완전 분해세척 전문 <strong>새온 에어클린</strong></p>
+        </div>
+        <div class="hero-ctas">
+          <a href="tel:01020497050" class="btn btn-navy">전화 상담 010-2049-7050</a>
+          <a href="#pricing" class="btn btn-soft">요금표 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="why">
+    <div class="sec-head">
+      <h2 class="sec-title">새온 에어클린이 꼼꼼한 이유</h2>
+      <p class="sec-sub">겉만 닦는 간편 세척이 아니라, 냄새와 곰팡이 원인부터 잡습니다.</p>
+    </div>
+    <div class="grid-2">
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+        </svg>
+        <div>
+          <h3>완전 분해 세척</h3>
+          <p>패널·필터는 물론 드레인판·송풍팬·냉각핀까지 분리해 구석구석 세척합니다.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+        </svg>
+        <div>
+          <h3>고압 세척 &amp; 완벽 보양</h3>
+          <p>전용 가대와 방수 보양지로 주변 가구·바닥에 물 튀김 없이 깨끗하게 작업합니다.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+        </svg>
+        <div>
+          <h3>투명한 표준 요금제</h3>
+          <p>사전에 안내드린 요금표 기준으로 진행하며, 현장 추가 비용은 먼저 상의합니다.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <div>
+          <h3>전·후 확인 &amp; 작동 테스트</h3>
+          <p>세척 전·후 상태를 직접 확인시켜 드리고, 냉방·송풍·배수 정상 작동까지 점검합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="detergent">
+    <div class="sec-head">
+      <h2 class="sec-title">사용 세정제 안내</h2>
+      <p class="sec-sub">우리 가족이 마시는 바람이 닿는 곳, 검증된 전용 세정제만 정량 희석해 사용합니다.</p>
+    </div>
+    <div class="det-card">
+      <div class="det-photo-box">
+        <img src="assets/calclean.jpg" alt="미국 뉴칼곤 칼크린(CalClean) 에어컨 전용 세정제">
+      </div>
+      <div class="det-info">
+        <h3>미국 뉴칼곤(Nu-Calgon) '칼크린' 정품 사용</h3>
+        <p>냉난방기 열교환기(냉각핀) 세척을 위해 개발된 전문가용 세정제입니다. 찌든 기름때와 먼지를 말끔히 분해하면서도 알루미늄 냉각핀 부식을 막아 에어컨 수명을 지켜 줍니다.</p>
+        <ul class="det-points">
+          <li><span class="det-dot"></span>미국 USDA 등록 · NSF 인증 제품</li>
+          <li><span class="det-dot"></span>알루미늄 냉각핀 부식 방지</li>
+          <li><span class="det-dot"></span>생분해성 계면활성제 기반</li>
+          <li><span class="det-dot"></span>고압수 꼼꼼 헹굼으로 잔여물 제거</li>
+        </ul>
+        <p class="det-note">※ 원액이 아닌 권장 비율로 정량 희석해 사용하며, 세척 후 깨끗한 고압수로 충분히 헹궈 마무리합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="pricing">
+    <div class="sec-head">
+      <h2 class="sec-title">표준 요금표</h2>
+      <p class="sec-sub">기본 참고 요금입니다. 연식·설치 환경·복합 기종에 따라 상담 시 정확히 안내해 드립니다.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="요금 분류">
+      <button class="tab active" type="button" data-cat="가정용">가정용</button>
+      <button class="tab" type="button" data-cat="시스템(천장형)">시스템(천장형)</button>
+      <button class="tab" type="button" data-cat="추가 옵션">추가 옵션</button>
+    </div>
+    <div class="price-panel" id="pricePanel"></div>
+    <p class="price-foot">※ 다대수(2대 이상) · 상가/사무실 대량 세척은 별도 상담해 드립니다. 주차비·원거리 출장비는 실비 별도 협의입니다.</p>
+
+    <div class="calc-card" id="estimator">
+      <div class="calc-head">
+        <h3>우리 집 예상 견적·소요 시간 계산기</h3>
+        <span>수량만 눌러서 미리 확인해 보세요</span>
+      </div>
+      <div class="calc-list" id="calcList"></div>
+      <div class="calc-summary">
+        <div class="calc-sum-nums">
+          <div>
+            <span class="lbl">예상 금액 (참고가)</span>
+            <strong id="calcTotal">0원</strong>
+          </div>
+          <div>
+            <span class="lbl">예상 소요 시간</span>
+            <span class="time-val" id="calcTime">기종을 선택해 주세요</span>
+          </div>
+        </div>
+        <button type="button" class="calc-reset" id="calcReset">초기화</button>
+      </div>
+      <p class="calc-note">※ 기본 표준 요금 기준 예상치입니다. 현장 오염도·설치 환경에 따라 달라질 수 있으며, 정확한 금액은 상담 시 안내해 드립니다.</p>
+    </div>
+
+    <div class="call-prep">
+      <strong>전화 예약 시 이것만 알려 주세요</strong>
+      <span class="prep-pill">1. 기종·대수</span>
+      <span class="prep-pill">2. 지역(아파트/상가)</span>
+      <span class="prep-pill">3. 희망 날짜·시간</span>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="promise">
+    <div class="sec-head">
+      <h2 class="sec-title">새온 에어클린의 3가지 안심 약속</h2>
+      <p class="sec-sub">처음 맡기시는 분도 걱정 없도록 작업 전부터 마감까지 투명하게 진행합니다.</p>
+    </div>
+    <div class="promise-grid">
+      <div class="promise-card">
+        <span class="promise-num">약속 01</span>
+        <h3>임의 추가 요금 없음</h3>
+        <p>사전에 안내드린 요금표 기준으로 진행하며, 현장 특수 작업이 필요할 때만 작업 전 먼저 상의합니다.</p>
+      </div>
+      <div class="promise-card">
+        <span class="promise-num">약속 02</span>
+        <h3>물 튐·오염 완벽 보양</h3>
+        <p>전용 세척 가대와 방수 보양지로 바닥·벽면·가구를 꼼꼼히 보호하고 오염수를 깔끔하게 회수합니다.</p>
+      </div>
+      <div class="promise-card">
+        <span class="promise-num">약속 03</span>
+        <h3>시운전·뒷정리까지 완료</h3>
+        <p>세척이 끝난 뒤 냉방·송풍·배수 정상 작동을 함께 확인하고 작업 공간 주변까지 정리하고 마무리합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="process">
+    <div class="sec-head">
+      <h2 class="sec-title">세척 진행 과정</h2>
+      <p class="sec-sub">사전 점검과 꼼꼼한 보양부터 고압세척, 시운전 마감까지 한 번에 진행합니다.</p>
+    </div>
+    <div class="photo-grid">
+      <button type="button" class="photo-card" data-full="assets/char-1.jpg" data-cap="1단계 · 분해 &amp; 내부 상태 점검">
+        <div class="photo-frame"><img src="assets/char-1.jpg" alt="에어컨 분해 및 내부 점검"></div>
+        <div class="photo-cap"><strong>분해 &amp; 내부 점검</strong><span>부품 분리·오염도 확인</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/char-2.jpg" data-cap="2단계 · 전용 세척 가대 설치">
+        <div class="photo-frame"><img src="assets/char-2.jpg" alt="전용 세척 가대 설치"></div>
+        <div class="photo-cap"><strong>전용 가대 설치</strong><span>주변 물 튐 완벽 차단</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/char-3.jpg" data-cap="3단계 · 친환경 고압세척">
+        <div class="photo-frame"><img src="assets/char-3.jpg" alt="친환경 고압세척"></div>
+        <div class="photo-cap"><strong>친환경 고압세척</strong><span>냉각핀 곰팡이 집중 세척</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/char-4.jpg" data-cap="4단계 · 건조·조립 &amp; 마감 점검">
+        <div class="photo-frame"><img src="assets/char-4.jpg" alt="건조 조립 및 마감 점검"></div>
+        <div class="photo-cap"><strong>조립 &amp; 마감 점검</strong><span>시운전·주변 깔끔 정리</span></div>
+      </button>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">1</span>
+        <div><h4>작동 점검·보양</h4><p>냉방 확인 및 가구·바닥 보양</p></div>
+      </div>
+      <div class="step">
+        <span class="step-num">2</span>
+        <div><h4>완전 분해</h4><p>패널·드레인판·송풍팬 분리</p></div>
+      </div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <div><h4>고압 세척</h4><p>친환경 세제 및 고압수 세척</p></div>
+      </div>
+      <div class="step">
+        <span class="step-num">4</span>
+        <div><h4>건조·재조립</h4><p>물기 제거 후 정밀 조립</p></div>
+      </div>
+      <div class="step">
+        <span class="step-num">5</span>
+        <div><h4>최종 테스트</h4><p>시운전·누수 확인·뒷정리</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="cases">
+    <div class="sec-head">
+      <h2 class="sec-title">실제 작업 사례</h2>
+      <p class="sec-sub">복잡한 설명 대신, 실제 현장과 핵심 작업 내용만 한눈에 정리했습니다.</p>
+    </div>
+    <div class="cases-grid">
+      <button type="button" class="case-card" data-full="assets/case-jeonpo-main.jpg" data-cap="부산 전포동 오피스텔 · 1Way 시스템 에어컨 가대 고압세척">
+        <div class="case-thumb"><img src="assets/case-jeonpo-main.jpg" alt="부산 전포동 오피스텔 1Way 시스템 에어컨 가대 고압세척" style="object-position: center 22%;"></div>
+        <div class="case-body">
+          <div class="case-tags"><span class="case-tag">부산 전포동</span><span class="case-tag is-navy">1Way 시스템</span></div>
+          <strong>전포동 오피스텔</strong>
+          <p>전용 가대 설치 후 송풍팬·드레인판 곰팡이·슬러지 완전 세척</p>
+        </div>
+      </button>
+      <button type="button" class="case-card" data-full="assets/case-banyeo-main.jpg" data-cap="부산 반여동 센텀트루엘 · LG 휘센 듀얼스탠드 완전 분해세척 완료">
+        <div class="case-thumb"><img src="assets/case-banyeo-main.jpg" alt="부산 반여동 센텀트루엘 LG 휘센 듀얼스탠드" style="object-position: center 22%;"></div>
+        <div class="case-body">
+          <div class="case-tags"><span class="case-tag">부산 반여동</span><span class="case-tag is-navy">듀얼스탠드</span></div>
+          <strong>센텀트루엘 듀얼스탠드</strong>
+          <p>냉각핀 하단·드레인·듀얼팬 내부 곰팡이 완전 제거 후 시운전 완료</p>
+        </div>
+      </button>
+      <button type="button" class="case-card" data-full="assets/case-gimhae-main.jpg" data-cap="김해 컴포즈커피 · 야간 4Way 천장형 완전 분해세척">
+        <div class="case-thumb"><img src="assets/case-gimhae-main.jpg" alt="김해 컴포즈커피 야간 4Way 천장형 완전 분해세척"></div>
+        <div class="case-body">
+          <div class="case-tags"><span class="case-tag">김해</span><span class="case-tag is-navy">4Way 시스템</span></div>
+          <strong>김해 컴포즈커피</strong>
+          <p>영업 종료 후 패널·필터·송풍팬·드레인판 완전 분해 및 고압세척·시운전 완료</p>
+        </div>
+      </button>
+      <button type="button" class="case-card" data-full="assets/case-choryang-main.jpg" data-cap="부산 초량동 카페 · 4Way 천장형 보양 및 세척 가대">
+        <div class="case-thumb"><img src="assets/case-choryang-main.jpg" alt="부산 초량동 카페 4Way 천장형 세척 보양 작업" style="object-position: center 45%;"></div>
+        <div class="case-body">
+          <div class="case-tags"><span class="case-tag">부산 초량동</span><span class="case-tag is-navy">4Way 천장형</span></div>
+          <strong>초량동 카페</strong>
+          <p>매장 카운터 방수 보양 후 막힌 흡입 필터·내부 꼼꼼 고압세척</p>
+        </div>
+      </button>
+      <button type="button" class="case-card" data-full="assets/case-yangsan-main.jpg" data-cap="양산 주택 · LG 휘센 1Way 시스템 에어컨 가대 고압세척">
+        <div class="case-thumb"><img src="assets/case-yangsan-main.jpg" alt="양산 주택 LG 휘센 1Way 시스템 에어컨 가대 고압세척" style="object-position: center 30%;"></div>
+        <div class="case-body">
+          <div class="case-tags"><span class="case-tag">양산</span><span class="case-tag is-navy">1Way 시스템</span></div>
+          <strong>양산 주택</strong>
+          <p>전용 세척 가대 설치 후 드레인판 물때·슬러지 제거 및 내부 고압세척</p>
+        </div>
+      </button>
+      <button type="button" class="case-card" data-full="assets/case-piano-main.jpg" data-cap="부산 남구 용호동 예송음악 피아노학원 · 4Way 천장형 세척 가대 및 방수 보양">
+        <div class="case-thumb"><img src="assets/case-piano-main.jpg" alt="부산 남구 용호동 예송음악 피아노학원 4Way 천장형 세척 보양 작업"></div>
+        <div class="case-body">
+          <div class="case-tags"><span class="case-tag">부산 남구 용호동</span><span class="case-tag is-navy">4Way 천장형</span></div>
+          <strong>예송음악 피아노학원</strong>
+          <p>피아노·책상·바닥 방수 보양 후 전용 가대 설치, 냉각핀 먼지·곰팡이 고압세척</p>
+        </div>
+      </button>
+      <button type="button" class="case-card" data-full="assets/ba-yoajung-all-after.jpg" data-cap="요아정 카페 · 상가 천장형 완전 분해세척 완료">
+        <div class="case-thumb"><img src="assets/ba-yoajung-all-after.jpg" alt="요아정 카페 상가 천장형 완전 분해세척 완료"></div>
+        <div class="case-body">
+          <div class="case-tags"><span class="case-tag">상가</span><span class="case-tag is-navy">천장형</span></div>
+          <strong>요아정 카페</strong>
+          <p>전체 분해 후 드레인판 슬러지·냉각핀·송풍팬 고압세척 완료</p>
+        </div>
+      </button>
+    </div>
+    <p class="case-note">앞으로 부산·양산·김해 현장 사례가 계속 업데이트됩니다.</p>
+  </section>
+
+  <section class="wrap sec" id="before-after">
+    <div class="sec-head">
+      <h2 class="sec-title">세척 전 / 후 비교</h2>
+      <p class="sec-sub">동일 현장에서 직접 촬영한 실제 분해세척 전·후 사진입니다. 사진을 누르면 크게 보실 수 있어요.</p>
+    </div>
+    <div class="ba-grid">
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/case-jeonpo-fan-before.jpg" data-cap="전포동 오피스텔 1Way 송풍팬 · 세척 전">
+            <img src="assets/case-jeonpo-fan-before.jpg" alt="전포동 오피스텔 1Way 송풍팬 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/case-jeonpo-fan-after.jpg" data-cap="전포동 오피스텔 1Way 송풍팬 · 세척 후">
+            <img src="assets/case-jeonpo-fan-after.jpg" alt="전포동 오피스텔 1Way 송풍팬 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-cap">
+          <strong>전포동 오피스텔 · 1Way 송풍팬</strong>
+          <span>먼지·곰팡이로 덮인 블로워·단열재 고압세척 완료</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/case-jeonpo-drain-before.jpg" data-cap="전포동 오피스텔 1Way 드레인판 · 세척 전">
+            <img src="assets/case-jeonpo-drain-before.jpg" alt="전포동 오피스텔 1Way 드레인판 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/case-jeonpo-drain-after.jpg" data-cap="전포동 오피스텔 1Way 드레인판 · 세척 후">
+            <img src="assets/case-jeonpo-drain-after.jpg" alt="전포동 오피스텔 1Way 드레인판 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-cap">
+          <strong>전포동 오피스텔 · 1Way 드레인판</strong>
+          <span>갈색 슬러지·곰팡이 완전 제거 후 헹굼 완료</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/case-banyeo-coil-before.jpg" data-cap="반여동 센텀트루엘 듀얼스탠드 냉각핀 하단·드레인 · 세척 전">
+            <img src="assets/case-banyeo-coil-before.jpg" alt="반여동 센텀트루엘 냉각핀 하단 드레인 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/case-banyeo-coil-after.jpg" data-cap="반여동 센텀트루엘 듀얼스탠드 냉각핀 하단·드레인 · 세척 후">
+            <img src="assets/case-banyeo-coil-after.jpg" alt="반여동 센텀트루엘 냉각핀 하단 드레인 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-cap">
+          <strong>반여동 센텀트루엘 · 냉각핀 하단·드레인</strong>
+          <span>검은 곰팡이 포자 완전 제거 및 고압 헹굼</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/case-banyeo-fan-before.jpg" data-cap="반여동 센텀트루엘 듀얼스탠드 팬 커버 · 세척 전">
+            <img src="assets/case-banyeo-fan-before.jpg" alt="반여동 센텀트루엘 듀얼스탠드 팬 커버 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/case-banyeo-fan-after.jpg" data-cap="반여동 센텀트루엘 듀얼스탠드 팬 커버 · 세척 후">
+            <img src="assets/case-banyeo-fan-after.jpg" alt="반여동 센텀트루엘 듀얼스탠드 팬 커버 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-cap">
+          <strong>반여동 센텀트루엘 · 듀얼팬 내부 커버</strong>
+          <span>곰팡이·물때 제거 후 새것처럼 복원</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/case-choryang-before.jpg" data-cap="부산 초량동 카페 4Way 흡입 필터 · 세척 전">
+            <img src="assets/case-choryang-before.jpg" alt="부산 초량동 카페 4Way 흡입 필터 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/case-choryang-after.jpg" data-cap="부산 초량동 카페 4Way 흡입 필터 · 세척 후">
+            <img src="assets/case-choryang-after.jpg" alt="부산 초량동 카페 4Way 흡입 필터 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-cap">
+          <strong>초량동 카페 · 4Way 흡입 필터</strong>
+          <span>두껍게 막힌 먼지층 고압세척으로 완벽 제거</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/case-yangsan-before.jpg" data-cap="양산 주택 1Way 드레인판 · 세척 전 (물때·슬러지)">
+            <img src="assets/case-yangsan-before.jpg" alt="양산 주택 1Way 드레인판 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/case-yangsan-after.jpg" data-cap="양산 주택 1Way 드레인판 · 세척 후">
+            <img src="assets/case-yangsan-after.jpg" alt="양산 주택 1Way 드레인판 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-cap">
+          <strong>양산 주택 · 1Way 드레인판</strong>
+          <span>굳은 물때·젤리형 슬러지 완전 제거 후 헹굼 완료</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/case-piano-before.jpg" data-cap="부산 남구 용호동 예송음악 피아노학원 4Way 냉각핀 · 세척 전">
+            <img src="assets/case-piano-before.jpg" alt="예송음악 피아노학원 4Way 냉각핀 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/case-piano-after.jpg" data-cap="부산 남구 용호동 예송음악 피아노학원 4Way 냉각핀 · 세척 후">
+            <img src="assets/case-piano-after.jpg" alt="예송음악 피아노학원 4Way 냉각핀 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-cap">
+          <strong>용호동 예송음악 피아노학원 · 4Way 냉각핀</strong>
+          <span>먼지·곰팡이로 막힌 열교환기 고압세척 완료</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-yoajung-all-before.jpg" data-cap="상가 4Way 전체 부품 · 세척 전">
+            <img src="assets/ba-yoajung-all-before.jpg" alt="상가 4Way 전체 분해 부품 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-yoajung-all-after.jpg" data-cap="상가 4Way 전체 부품 · 세척 후">
+            <img src="assets/ba-yoajung-all-after.jpg" alt="상가 4Way 전체 분해 부품 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>상가 4Way 전체 분해</strong>
+          <span>모든 부품 분리 세척 후 보호 매트 위 정렬</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-yoajung-drain-before.jpg" data-cap="상가 4Way 드레인판 · 세척 전 (붉은 슬러지)">
+            <img src="assets/ba-yoajung-drain-before.jpg" alt="상가 4Way 드레인판 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-yoajung-drain-after.jpg" data-cap="상가 4Way 드레인판 · 세척 후">
+            <img src="assets/ba-yoajung-drain-after.jpg" alt="상가 4Way 드레인판 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>상가 드레인판 (슬러지 제거)</strong>
+          <span>두껍게 쌓인 붉은 물때·슬러지 완전 세척</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-yoajung-coil-before.jpg" data-cap="상가 4Way 냉각핀 · 세척 전">
+            <img src="assets/ba-yoajung-coil-before.jpg" alt="상가 4Way 냉각핀 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-yoajung-coil-after.jpg" data-cap="상가 4Way 냉각핀 · 세척 후">
+            <img src="assets/ba-yoajung-coil-after.jpg" alt="상가 4Way 냉각핀 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>상가 냉각핀 (열교환기)</strong>
+          <span>곰팡이·오염물 제거 후 은빛 냉각핀 복원</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-yoajung-fan-before.jpg" data-cap="상가 4Way 송풍팬 · 세척 전">
+            <img src="assets/ba-yoajung-fan-before.jpg" alt="상가 4Way 송풍팬 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-yoajung-fan-after.jpg" data-cap="상가 4Way 송풍팬 · 세척 후">
+            <img src="assets/ba-yoajung-fan-after.jpg" alt="상가 4Way 송풍팬 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>상가 송풍팬 (임펠러)</strong>
+          <span>묵은 먼지 싹 씻어내고 광택까지 복원</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-fan-before.jpg" data-cap="송풍팬 · 세척 전 (곰팡이·먼지 오염)">
+            <img src="assets/ba-fan-before.jpg" alt="송풍팬 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-fan-after.jpg" data-cap="송풍팬 · 세척 후 (고압 세척 완료)">
+            <img src="assets/ba-fan-after.jpg" alt="송풍팬 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>송풍팬 (블로워팬)</strong>
+          <span>날개 사이 곰팡이·먼지 제거 후 말끔하게 세척</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-drain-before.jpg" data-cap="드레인판(물받이) · 세척 전">
+            <img src="assets/ba-drain-before.jpg" alt="드레인판 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-drain-after.jpg" data-cap="드레인판(물받이) · 세척 후">
+            <img src="assets/ba-drain-after.jpg" alt="드레인판 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>드레인판 (물받이)</strong>
+          <span>배수 고임 찌든 때·이물질까지 깨끗하게 정리</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-filter-before.jpg" data-cap="에어컨 필터 · 세척 전 (먼지 누적)">
+            <img src="assets/ba-filter-before.jpg" alt="에어컨 필터 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-filter-after.jpg" data-cap="에어컨 필터 · 세척 후">
+            <img src="assets/ba-filter-after.jpg" alt="에어컨 필터 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>에어컨 필터</strong>
+          <span>막혀 있던 미세먼지 제거 후 바람길 회복</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-panel-before.jpg" data-cap="4Way 천장형 외부 패널 · 세척 전">
+            <img src="assets/ba-4w-panel-before.jpg" alt="4Way 외부 패널 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-panel-after.jpg" data-cap="4Way 천장형 외부 패널 · 세척 후">
+            <img src="assets/ba-4w-panel-after.jpg" alt="4Way 외부 패널 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>4Way 외부 패널</strong>
+          <span>곰팡이 얼룩 제거 및 시운전 정상 작동 확인</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-filter-before.jpg" data-cap="4Way 흡입 필터 · 세척 전 (먼지 누적)">
+            <img src="assets/ba-4w-filter-before.jpg" alt="4Way 흡입 필터 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-filter-after.jpg" data-cap="4Way 흡입 필터 · 세척 후">
+            <img src="assets/ba-4w-filter-after.jpg" alt="4Way 흡입 필터 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>4Way 흡입 필터</strong>
+          <span>두껍게 쌓인 먼지층 완전 세척</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-fan-before.jpg" data-cap="4Way 송풍팬(임펠러) · 세척 전">
+            <img src="assets/ba-4w-fan-before.jpg" alt="4Way 송풍팬 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-fan-after.jpg" data-cap="4Way 송풍팬(임펠러) · 세척 후">
+            <img src="assets/ba-4w-fan-after.jpg" alt="4Way 송풍팬 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>4Way 송풍팬 (임펠러)</strong>
+          <span>날개 먼지 제거 후 광택까지 말끔하게</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-body-before.jpg" data-cap="4Way 내부 단열 바디 · 세척 전">
+            <img src="assets/ba-4w-body-before.jpg" alt="4Way 내부 단열 바디 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-body-after.jpg" data-cap="4Way 내부 단열 바디 · 세척 후">
+            <img src="assets/ba-4w-body-after.jpg" alt="4Way 내부 단열 바디 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>4Way 내부 드레인판</strong>
+          <span>스티로폼 틈새 검은 곰팡이 집중 제거</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-coil-before.jpg" data-cap="4Way 냉각핀(열교환기) · 세척 전">
+            <img src="assets/ba-4w-coil-before.jpg" alt="4Way 냉각핀 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-coil-after.jpg" data-cap="4Way 냉각핀(열교환기) · 세척 후">
+            <img src="assets/ba-4w-coil-after.jpg" alt="4Way 냉각핀 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>4Way 냉각핀 (열교환기)</strong>
+          <span>찌든 오염 세척 후 본래 은빛 회복</span>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-vane-before.jpg" data-cap="4Way 토출구 날개 · 세척 전">
+            <img src="assets/ba-4w-vane-before.jpg" alt="4Way 토출구 날개 세척 전">
+            <span class="ba-badge before">BEFORE</span>
+          </button>
+          <button type="button" class="ba-btn" data-full="assets/ba-4w-vane-after.jpg" data-cap="4Way 토출구 날개 · 세척 후">
+            <img src="assets/ba-4w-vane-after.jpg" alt="4Way 토출구 날개 세척 후">
+            <span class="ba-badge after">AFTER</span>
+          </button>
+        </div>
+        <div class="ba-body">
+          <strong>4Way 토출구 · 바람 날개</strong>
+          <span>곰팡이 점 싹 지워 투명하게 마감</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="videos">
+    <div class="sec-head">
+      <h2 class="sec-title">현장 작업 하이라이트</h2>
+      <p class="sec-sub">실제 가정집·카페에서 고압세척과 보양 작업을 진행하는 움직이는 장면입니다. 눌러서 크게 보실 수 있어요.</p>
+    </div>
+    <div class="video-grid">
+      <article class="video-card">
+        <button type="button" class="video-frame" data-full="assets/vid-2.webp" data-cap="가정집 천장형 고압세척 (움직이는 현장 장면)">
+          <img src="assets/vid-2.webp" alt="가정집 천장형 고압세척 현장">
+          <span class="vid-tag">현장 클립</span>
+        </button>
+        <div class="video-cap"><strong>가정집 천장형 고압세척</strong><span>거실 전용 가대 설치 후 안전하게 세척</span></div>
+      </article>
+      <article class="video-card">
+        <button type="button" class="video-frame" data-full="assets/vid-1.webp" data-cap="요아정 카페 · 천장형 세척 (움직이는 현장 장면)">
+          <img src="assets/vid-1.webp" alt="요아정 카페 천장형 세척 현장">
+          <span class="vid-tag">현장 클립</span>
+        </button>
+        <div class="video-cap"><strong>요아정 카페 · 천장형 세척</strong><span>매장 카운터 방수 보양 후 고압세척</span></div>
+      </article>
+      <article class="video-card">
+        <button type="button" class="video-frame" data-full="assets/vid-3.webp" data-cap="카페 051 · 상가 천장형 작업 (움직이는 현장 장면)">
+          <img src="assets/vid-3.webp" alt="카페 051 상가 천장형 작업 현장">
+          <span class="vid-tag">현장 클립</span>
+        </button>
+        <div class="video-cap"><strong>카페 051 · 상가 천장형 작업</strong><span>내부 분해 세척 현장</span></div>
+      </article>
+      <article class="video-card">
+        <button type="button" class="video-frame" data-full="assets/vid-4.webp" data-cap="카페 051 · 오염수 회수 세척 (움직이는 현장 장면)">
+          <img src="assets/vid-4.webp" alt="카페 051 오염수 회수 세척 현장">
+          <span class="vid-tag">현장 클립</span>
+        </button>
+        <div class="video-cap"><strong>카페 051 · 오염수 회수 세척</strong><span>물 튐 없는 전용 배수 호스 작업</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="gallery">
+    <div class="sec-head">
+      <h2 class="sec-title">실제 시공 현장</h2>
+      <p class="sec-sub">가정집부터 카페·상가까지 직접 작업한 현장 사진입니다. 사진을 눌러 크게 보실 수 있어요.</p>
+    </div>
+    <div class="photo-grid">
+      <button type="button" class="photo-card" data-full="assets/case-gimhae-water.jpg" data-cap="김해 컴포즈커피 · 4Way 세척 중 배출된 오염수">
+        <div class="photo-frame"><img src="assets/case-gimhae-water.jpg" alt="김해 컴포즈커피 4Way 세척 중 배출된 오염수"></div>
+        <div class="photo-cap"><strong>김해 컴포즈커피</strong><span>세척 중 배출된 오염수</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/work-1.jpg" data-cap="카페 051 · 천장형 4Way 고압세척">
+        <div class="photo-frame"><img src="assets/work-1.jpg" alt="카페 051 천장형 4Way 에어컨 고압세척 작업"></div>
+        <div class="photo-cap"><strong>카페 051</strong><span>천장형 4Way 고압세척</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/work-2.jpg" data-cap="카페 051 · 천장형 4Way 마무리 클리닝">
+        <div class="photo-frame"><img src="assets/work-2.jpg" alt="카페 051 천장형 4Way 마무리 닦기 작업"></div>
+        <div class="photo-cap"><strong>카페 051</strong><span>4Way 날개·외부 마무리</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/work-5.jpg" data-cap="컴포즈커피 · 상가 천장형 세척 및 카운터 보양">
+        <div class="photo-frame"><img src="assets/work-5.jpg" alt="컴포즈커피 천장형 에어컨 세척 작업"></div>
+        <div class="photo-cap"><strong>컴포즈커피</strong><span>카운터 보양·고압세척</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/work-4.jpg" data-cap="요아정 카페 · 상가 천장형 세척 및 카운터 보양">
+        <div class="photo-frame"><img src="assets/work-4.jpg" alt="요아정 카페 천장형 에어컨 세척 작업"></div>
+        <div class="photo-cap"><strong>요아정 카페</strong><span>매장 카운터 완벽 보양</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/work-3.jpg" data-cap="가정집 · 스탠드 에어컨 내부 고압세척">
+        <div class="photo-frame"><img src="assets/work-3.jpg" alt="가정집 스탠드 에어컨 내부 고압세척 작업"></div>
+        <div class="photo-cap"><strong>가정집 스탠드</strong><span>내부 고압세척</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/work-6.jpg" data-cap="가정집 · 스탠드 듀얼팬 완전 분해">
+        <div class="photo-frame"><img src="assets/work-6.jpg" alt="가정집 스탠드 듀얼팬 완전 분해 작업"></div>
+        <div class="photo-cap"><strong>가정집 스탠드</strong><span>듀얼팬 완전 분해</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/work-7.jpg" data-cap="가정집 · 천장형 1Way 전용 가대 고압세척">
+        <div class="photo-frame"><img src="assets/work-7.jpg" alt="가정집 천장형 1Way 전용 가대 고압세척"></div>
+        <div class="photo-cap"><strong>가정집 천장형</strong><span>1Way 가대 고압세척</span></div>
+      </button>
+      <button type="button" class="photo-card" data-full="assets/work-8.jpg" data-cap="가정집 · LG 휘센 천장형 분해·점검">
+        <div class="photo-frame"><img src="assets/work-8.jpg" alt="가정집 LG 휘센 천장형 분해 점검"></div>
+        <div class="photo-cap"><strong>가정집 LG 휘센</strong><span>천장형 분해·점검</span></div>
+      </button>
+    </div>
+    <p class="real-hint">사진을 탭하면 큰 화면으로 보실 수 있습니다.</p>
+  </section>
+
+  <section class="wrap sec" id="area">
+    <div class="sec-head">
+      <h2 class="sec-title">출장 서비스 지역</h2>
+      <p class="sec-sub">부산 전 지역을 중심으로 양산·김해까지 출장 가능합니다. 그 외 인근 지역은 전화로 문의해 주세요.</p>
+    </div>
+    <div class="area-card">
+      <div class="area-list">
+        <span class="area-pill">해운대구</span>
+        <span class="area-pill">수영구</span>
+        <span class="area-pill">부산진구</span>
+        <span class="area-pill">동래구</span>
+        <span class="area-pill">연제구</span>
+        <span class="area-pill">남구</span>
+        <span class="area-pill">북구</span>
+        <span class="area-pill">금정구</span>
+        <span class="area-pill">사상구</span>
+        <span class="area-pill">사하구</span>
+        <span class="area-pill">강서구</span>
+        <span class="area-pill">동구·서구·중구·영도구</span>
+        <span class="area-pill">기장군</span>
+        <span class="area-pill" style="background: var(--teal-tint); color: var(--teal); border-color: var(--teal);">양산시</span>
+        <span class="area-pill" style="background: var(--teal-tint); color: var(--teal); border-color: var(--teal);">김해시</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="faq">
+    <div class="sec-head">
+      <h2 class="sec-title">자주 묻는 질문</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>소요 시간은 얼마나 걸리나요?</span>
+          <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">벽걸이 1대는 약 1시간 내외, 스탠드 1대는 약 1시간 30분~2시간, 투인원(스탠드+벽걸이)은 약 2시간 30분 정도 소요됩니다. 오염도와 설치 구조에 따라 달라질 수 있습니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>방문 전에 따로 준비할 게 있나요?</span>
+          <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">에어컨 바로 아래의 작은 물건만 치워 두시면 됩니다. 부품 세척을 위해 화장실이나 베란다 수도 사용이 필요합니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>에어컨 청소는 언제 받는 게 가장 좋나요?</span>
+          <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">성수기(5~8월) 전인 봄철(3~5월)에 미리 예약하시면 원하시는 날짜와 시간대를 훨씬 여유롭게 잡으실 수 있습니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>예약할 때 어떤 정보를 알려 드리면 되나요?</span>
+          <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">① 에어컨 종류 및 대수(예: 투인원 1세트) ② 지역·아파트/상가 여부 ③ 희망 날짜·시간대를 알려 주시면 빠르게 안내해 드립니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta-band">
+      <h2>견적·예약 문의하기</h2>
+      <p>부산·양산·김해 에어컨 완전 분해세척 상담<br>기종과 지역을 알려 주시면 친절히 안내해 드립니다.</p>
+      <div class="hero-ctas">
+        <a href="tel:01020497050" class="btn btn-white">전화 상담하기</a>
+        <a href="https://blog.naver.com/binjh0707" class="btn btn-glass">네이버 블로그 보기</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-logo-wrap">
+    <img src="assets/logo.jpg" alt="새온 에어클린 SAEON AIR CLEAN 로고">
+  </div>
+  <div>
+    <strong>새온 에어클린</strong> · 부산·양산·김해 에어컨 완전 분해세척 전문<br>
+    사업자등록번호 767-03-03907 · 예약·상담 010-2049-7050<br>
+    <a href="https://blog.naver.com/binjh0707" style="color: var(--blue); font-weight: 600;">네이버 블로그: blog.naver.com/binjh0707</a><br>
+    © 2027 새온 에어클린
+  </div>
+</footer>
+
+<div class="dock" aria-label="빠른 문의">
+  <div class="dock-in">
+    <a href="tel:01020497050" class="btn btn-navy">전화 상담</a>
+    <a href="#pricing" class="btn btn-soft">요금표 보기</a>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 확대 보기">
+  <img id="lbImg" src="" alt="">
+  <div class="lightbox-cap" id="lbCap"></div>
+  <button type="button" class="lightbox-close" id="lbClose">닫기</button>
+</div>
+
+<script>
+(function() {
+  const PRICES = [
+    { cat: '가정용', name: '벽걸이 에어컨', amount: '80,000원', note: '완전 분해 세척 기준 (기본 참고가)' },
+    { cat: '가정용', name: '스탠드 일반형', amount: '130,000원', note: '기본 분해 고압 세척' },
+    { cat: '가정용', name: '스탠드 스마트·듀얼형', amount: '150,000원', note: '무풍·듀얼·복합 구조 기준' },
+    { cat: '가정용', name: '투인원 (스탠드+벽걸이)', amount: '170,000원', note: '할인 적용 세트 기준' },
+    { cat: '시스템(천장형)', name: '1Way 천장형 시스템', amount: '80,000원', note: '1대 기준' },
+    { cat: '시스템(천장형)', name: '4Way 천장형 시스템', amount: '150,000원', note: '상업·가정용 1대 기준' },
+    { cat: '추가 옵션', name: '실외기 세척', amount: '50,000원', note: '접근 가능한 위치 기준' },
+    { cat: '추가 옵션', name: '곰팡이·항균 코팅', amount: '30,000원', note: '1대 추가 기준' },
+    { cat: '추가 옵션', name: '주차비·원거리 출장비', amount: '별도 협의', note: '실비 기준 사전 안내' }
+  ];
+
+  const panel = document.getElementById('pricePanel');
+  function renderPrices(cat) {
+    panel.textContent = '';
+    const rows = PRICES.filter(p => p.cat === cat);
+    rows.forEach(p => {
+      const row = document.createElement('div');
+      row.className = 'price-row';
+      const left = document.createElement('div');
+      const title = document.createElement('p');
+      title.className = 'price-name';
+      title.textContent = p.name;
+      const note = document.createElement('p');
+      note.className = 'price-note';
+      note.textContent = p.note;
+      left.appendChild(title);
+      left.appendChild(note);
+      const amt = document.createElement('span');
+      amt.className = 'price-amt';
+      amt.textContent = p.amount;
+      row.appendChild(left);
+      row.appendChild(amt);
+      panel.appendChild(row);
+    });
+  }
+
+  document.querySelectorAll('.tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b === btn));
+      renderPrices(btn.dataset.cat);
+    });
+  });
+  renderPrices('가정용');
+
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  const lbClose = document.getElementById('lbClose');
+
+  document.querySelectorAll('.photo-card, .ba-btn, .video-frame, .case-card').forEach(card => {
+    card.addEventListener('click', () => {
+      lbImg.src = card.dataset.full;
+      lbImg.alt = card.dataset.cap || '';
+      lbCap.textContent = card.dataset.cap || '';
+      lb.classList.add('open');
+    });
+  });
+  function closeLb() {
+    lb.classList.remove('open');
+    lbImg.src = '';
+  }
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', e => {
+    if (e.target === lb) closeLb();
+  });
+
+  // Quick estimator
+  const CALC_ITEMS = [
+    { id: 'wall', name: '벽걸이 에어컨', price: 80000, minMin: 60, maxMin: 60 },
+    { id: 'stand', name: '스탠드 일반형', price: 130000, minMin: 90, maxMin: 120 },
+    { id: 'stand_dual', name: '스탠드 스마트·듀얼형', price: 150000, minMin: 90, maxMin: 120 },
+    { id: '2in1', name: '투인원 (할인가)', price: 170000, minMin: 150, maxMin: 150 },
+    { id: '1way', name: '1Way 천장형 시스템', price: 80000, minMin: 60, maxMin: 60 },
+    { id: '4way', name: '4Way 천장형 시스템', price: 150000, minMin: 90, maxMin: 90 }
+  ];
+  const qtyMap = {};
+  CALC_ITEMS.forEach(it => { qtyMap[it.id] = 0; });
+
+  const calcList = document.getElementById('calcList');
+  const calcTotal = document.getElementById('calcTotal');
+  const calcTime = document.getElementById('calcTime');
+
+  function fmtWon(n) {
+    return n.toLocaleString('ko-KR') + '원';
+  }
+  function fmtDur(min) {
+    const h = Math.floor(min / 60);
+    const m = min % 60;
+    if (h > 0 && m > 0) return h + '시간 ' + m + '분';
+    if (h > 0) return h + '시간';
+    return m + '분';
+  }
+  function updateCalcSummary() {
+    let total = 0, minT = 0, maxT = 0, count = 0;
+    CALC_ITEMS.forEach(it => {
+      const q = qtyMap[it.id] || 0;
+      if (q > 0) {
+        total += it.price * q;
+        minT += it.minMin * q;
+        maxT += it.maxMin * q;
+        count += q;
+      }
+    });
+    calcTotal.textContent = fmtWon(total);
+    if (count === 0) {
+      calcTime.textContent = '기종을 선택해 주세요';
+    } else if (minT === maxT) {
+      calcTime.textContent = '약 ' + fmtDur(minT);
+    } else {
+      calcTime.textContent = '약 ' + fmtDur(minT) + ' ~ ' + fmtDur(maxT);
+    }
+  }
+  function renderCalc() {
+    calcList.textContent = '';
+    CALC_ITEMS.forEach(it => {
+      const row = document.createElement('div');
+      row.className = 'calc-item';
+      const info = document.createElement('div');
+      info.className = 'calc-item-info';
+      const nm = document.createElement('strong');
+      nm.textContent = it.name;
+      const pr = document.createElement('span');
+      pr.textContent = fmtWon(it.price);
+      info.appendChild(nm);
+      info.appendChild(pr);
+
+      const ctrl = document.createElement('div');
+      ctrl.className = 'qty-ctrl';
+      const minus = document.createElement('button');
+      minus.type = 'button';
+      minus.className = 'qty-btn';
+      minus.textContent = '−';
+      minus.setAttribute('aria-label', it.name + ' 수량 줄이기');
+      const val = document.createElement('span');
+      val.className = 'qty-val';
+      val.textContent = String(qtyMap[it.id]);
+      const plus = document.createElement('button');
+      plus.type = 'button';
+      plus.className = 'qty-btn';
+      plus.textContent = '+';
+      plus.setAttribute('aria-label', it.name + ' 수량 늘리기');
+
+      minus.addEventListener('click', () => {
+        if (qtyMap[it.id] > 0) {
+          qtyMap[it.id] -= 1;
+          val.textContent = String(qtyMap[it.id]);
+          updateCalcSummary();
+        }
+      });
+      plus.addEventListener('click', () => {
+        qtyMap[it.id] = (qtyMap[it.id] || 0) + 1;
+        val.textContent = String(qtyMap[it.id]);
+        updateCalcSummary();
+      });
+
+      ctrl.appendChild(minus);
+      ctrl.appendChild(val);
+      ctrl.appendChild(plus);
+      row.appendChild(info);
+      row.appendChild(ctrl);
+      calcList.appendChild(row);
+    });
+    updateCalcSummary();
+  }
+  document.getElementById('calcReset').addEventListener('click', () => {
+    CALC_ITEMS.forEach(it => { qtyMap[it.id] = 0; });
+    renderCalc();
+  });
+  renderCalc();
+
+  // Logo song player in topbar
+  const songBtn = document.getElementById('logoSongBtn');
+  const songAudio = document.getElementById('logoSongAudio');
+  const songIcon = document.getElementById('logoSongIcon');
+  const songLabel = document.getElementById('logoSongLabel');
+  if (songBtn && songAudio && songIcon && songLabel) {
+    function setSongUI(playing) {
+      songBtn.classList.toggle('is-playing', playing);
+      songBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+      songIcon.textContent = playing ? '⏸' : '🎵';
+      songLabel.textContent = playing ? '일시정지' : '로고송 듣기';
+    }
+    songBtn.addEventListener('click', () => {
+      if (songAudio.paused) {
+        const p = songAudio.play();
+        if (p && typeof p.then === 'function') {
+          p.then(() => setSongUI(true)).catch(() => setSongUI(false));
+        } else {
+          setSongUI(true);
+        }
+      } else {
+        songAudio.pause();
+        setSongUI(false);
+      }
+    });
+    songAudio.addEventListener('ended', () => {
+      songAudio.currentTime = 0;
+      setSongUI(false);
+    });
+    songAudio.addEventListener('pause', () => {
+      if (songAudio.ended) return;
+      setSongUI(false);
+    });
+  }
+})();
+</script>
+</body>
+</html>
