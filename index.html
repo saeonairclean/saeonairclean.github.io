@@ -1517,6 +1517,78 @@ footer {
 @media (max-width: 640px) {
   .guide-grid { grid-template-columns: 1fr; }
 }
+
+/* 10초 소개 영상 섹션 (히어로 바로 아래) */
+.intro-card {
+  display: grid;
+  grid-template-columns: minmax(0, 290px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 10px 30px rgba(15, 39, 68, .07);
+}
+.intro-video-wrap {
+  width: 100%;
+  max-width: 290px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #0f2744;
+  box-shadow: 0 8px 22px rgba(15, 39, 68, .18);
+  aspect-ratio: 9 / 16;
+}
+.intro-video-wrap video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.intro-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.intro-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #e6f6f5;
+  color: #0e6f6c;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+.intro-copy h2 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.3;
+  color: var(--navy, #0f2744);
+}
+.intro-copy p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #475569;
+}
+.intro-hint {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 600;
+}
+@media (max-width: 720px) {
+  .intro-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 18px 16px;
+    text-align: center;
+  }
+  .intro-badge { align-self: center; }
+  .intro-copy h2 { font-size: 20px; }
+  .intro-video-wrap { max-width: 260px; }
+}
 </style>
 </head>
 <body>
@@ -1558,6 +1630,22 @@ footer {
           <a href="tel:01020497050" class="btn btn-navy">전화 상담 010-2049-7050</a>
           <a href="#pricing" class="btn btn-soft">요금표 보기</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="intro-video">
+    <div class="intro-card">
+      <div class="intro-video-wrap">
+        <video controls playsinline preload="metadata" poster="assets/intro-poster.jpg">
+          <source src="assets/intro-video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="intro-copy">
+        <span class="intro-badge">10초 인사 영상</span>
+        <h2>부산·양산·김해 에어컨 청소,<br>새온 에어클린이 인사드려요</h2>
+        <p>처음 맡기시는 분도 안심하실 수 있도록 분해세척 과정과 실제 시공 사례, 투명한 표준 요금표를 한눈에 담았습니다.</p>
+        <div class="intro-hint">🔊 재생 버튼을 누르면 음성과 함께 10초 소개가 나옵니다.</div>
       </div>
     </div>
   </section>
