@@ -463,6 +463,21 @@ img { display: block; max-width: 100%; }
   color: var(--ink);
   border: 1px solid var(--line);
 }
+.btn-talk {
+  background: #03C75A;
+  color: #FFFFFF;
+  border: 1px solid #02B351;
+}
+.btn-talk:hover, .btn-talk:active {
+  background: #02B351;
+}
+.talk-ico {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  vertical-align: -2px;
+  margin-right: 5px;
+}
 
 /* Sections */
 section.sec {
@@ -1269,8 +1284,14 @@ footer {
   max-width: 960px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.dock-in .btn {
+  padding-left: 8px;
+  padding-right: 8px;
+  font-size: 13.5px;
+  white-space: nowrap;
 }
 .dock .btn { min-height: 46px; font-size: 14.5px; }
 
@@ -1682,6 +1703,7 @@ footer {
         </div>
         <div class="hero-ctas">
           <a href="tel:01020497050" class="btn btn-navy"><svg class="tel-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>전화 상담 010-2049-7050</a>
+          <a href="https://talk.naver.com/W7VM3UC" target="_blank" rel="noopener noreferrer" class="btn btn-talk"><svg class="talk-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.82 2 11.53c0 2.77 1.54 5.23 3.94 6.79-.17.64-.63 2.33-.72 2.69-.11.45.17.44.35.32.14-.09 2.28-1.55 3.21-2.18.71.1 1.45.15 2.22.15 5.52 0 10-3.82 10-8.53S17.52 3 12 3Zm-3 9.7a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Zm3 0a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Zm3 0a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Z"/></svg>네이버 톡톡 문의</a>
           <a href="#pricing" class="btn btn-soft">요금표 보기</a>
         </div>
       </div>
@@ -2486,6 +2508,7 @@ footer {
       <p>부산·양산·김해 에어컨 완전 분해세척 상담<br>기종과 지역을 알려 주시면 친절히 안내해 드립니다.</p>
       <div class="hero-ctas">
         <a href="tel:01020497050" class="btn btn-white"><svg class="tel-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>전화 상담 010-2049-7050</a>
+        <a href="https://talk.naver.com/W7VM3UC" target="_blank" rel="noopener noreferrer" class="btn btn-talk"><svg class="talk-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.82 2 11.53c0 2.77 1.54 5.23 3.94 6.79-.17.64-.63 2.33-.72 2.69-.11.45.17.44.35.32.14-.09 2.28-1.55 3.21-2.18.71.1 1.45.15 2.22.15 5.52 0 10-3.82 10-8.53S17.52 3 12 3Zm-3 9.7a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Zm3 0a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Zm3 0a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Z"/></svg>네이버 톡톡 문의</a>
         <a href="https://blog.naver.com/binjh0707" class="btn btn-glass">네이버 블로그 보기</a>
       </div>
     </div>
@@ -2507,7 +2530,8 @@ footer {
 <div class="dock" aria-label="빠른 문의">
   <div class="dock-in">
     <a href="tel:01020497050" class="btn btn-navy"><svg class="tel-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>전화 상담</a>
-    <a href="#pricing" class="btn btn-soft">요금표 보기</a>
+    <a href="https://talk.naver.com/W7VM3UC" target="_blank" rel="noopener noreferrer" class="btn btn-talk"><svg class="talk-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.82 2 11.53c0 2.77 1.54 5.23 3.94 6.79-.17.64-.63 2.33-.72 2.69-.11.45.17.44.35.32.14-.09 2.28-1.55 3.21-2.18.71.1 1.45.15 2.22.15 5.52 0 10-3.82 10-8.53S17.52 3 12 3Zm-3 9.7a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Zm3 0a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Zm3 0a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Z"/></svg>톡톡 문의</a>
+    <a href="#pricing" class="btn btn-soft">요금표</a>
   </div>
 </div>
 
