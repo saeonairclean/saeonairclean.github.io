@@ -1287,13 +1287,19 @@ footer {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
 }
+.dock .btn { min-height: 46px; }
 .dock-in .btn {
   padding-left: 8px;
   padding-right: 8px;
   font-size: 13.5px;
   white-space: nowrap;
 }
-.dock .btn { min-height: 46px; font-size: 14.5px; }
+@media (max-width: 340px) {
+  .dock { padding-left: 10px; padding-right: 10px; }
+  .dock-in { gap: 6px; }
+  .dock-in .btn { padding-left: 6px; padding-right: 6px; font-size: 12.5px; gap: 4px; }
+  .dock-in .tel-ico, .dock-in .talk-ico { width: 15px; height: 15px; margin-right: 2px; }
+}
 
 /* Lightbox modal */
 .lightbox {
